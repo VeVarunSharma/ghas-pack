@@ -54,7 +54,7 @@ jobs:
       # security violations once the feature is enabled.
       - name: Dependency Review
         if: steps.dep-graph.outputs.enabled == 'true'
-        uses: actions/dependency-review-action@v4
+        uses: actions/dependency-review-action@v5
         with:
           fail-on-severity: "moderate"
           deny-licenses: "GPL-3.0"
